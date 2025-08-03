@@ -1,0 +1,75 @@
+/* General body styles */
+body {
+    font-family: 'Verdana', sans-serif;
+    background-color: #e0f2f7; /* Light blue background */
+    color: #333;
+    margin: 0; /* Remove default body margin */
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Container for main content */
+.container {
+    max-width: 900px;
+    margin: 30px auto; /* Center the container with top/bottom margin */
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Soft shadow */
+}
+
+/* Heading styles */
+h1 {
+    color: #007bff; /* Bright blue color */
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2.5em; /* Larger heading */
+}
+
+/* Paragraph styles */
+p {
+    margin-bottom: 15px;
+    text-align: justify; /* Justify text for a cleaner look */
+}
+
+/* Image styles */
+img {
+    max-width: 100%; /* Ensure image fits within container */
+    height: auto;
+    display: block; /* Allows margin: auto to center */
+    margin: 25px auto;
+    border: 2px solid #ddd; /* Light border */
+    border-radius: 8px; /* Slightly rounded corners for image */
+}
+
+/* Link styles */
+a {
+    color: #28a745; /* Green color for links */
+    text-decoration: none; /* Remove underline */
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline; /* Underline on hover */
+    color: #1e7e34; /* Darker green on hover */
+}
+
+/* Button styles */
+.tech-button {
+    display: block; /* Make it a block element to center */
+    width: 250px;
+    padding: 12px 20px;
+    margin: 40px auto; /* Center the button with more spacing */
+    background-color: #6f42c1; /* Purple button */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    text-align: center;
+    transition: background-color 0.3s ease; /* Smooth transition on hover */
+}
+
+.tech-button:hover {
+    background-color: #5a32a6; /* Darker purple on hover */
+}
